@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/oasf-agent-directory-mcp -->
-[![MCP Scorecard: 88/100](https://img.shields.io/badge/proofof.ai-88%2F100-5b21b6)](https://proofof.ai/scorecard/oasf-agent-directory-mcp.html)
 
 # Oasf Agent Directory MCP
 mcp-name: io.github.CSOAI-ORG/oasf-agent-directory-mcp
@@ -80,7 +79,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
 <!-- BUY-LADDER:END -->
-
 
 ## Configuration
 
